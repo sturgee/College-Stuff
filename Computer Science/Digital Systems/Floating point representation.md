@@ -1,4 +1,4 @@
-To store a decimal number in binary the decimal number is first converted to binary. This binary number is then expressed in exponential form similar to scientific notation.
+To store a decimal number in binary, the decimal number is first converted to binary. This binary number is then expressed in exponential form similar to scientific notation.
 
 For example, the number $5.125$ is $(101.001)_2$ and will be represented as $1.01001*2^2$ (as per [[Explicit and Implicit Normalization#Implicit Normalization| Implicit Normalization]]).
 
@@ -25,5 +25,5 @@ The formula will be  $(-1)^S \: 0.M \: 2^{E \: - \: Bias}$ if explicit normaliza
 # Special representation
 
 - Zero is represented as both exponent and mantissa as zero.
-- + and - infinity are represented as all 1 exponent and 0 mantissa.
+- +ve and -ve infinity are represented as all 1 exponent and 0 mantissa.
 - Not a number (NaN) is represented as all 1 exponent and non-zero mantissa
