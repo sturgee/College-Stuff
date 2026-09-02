@@ -1,0 +1,3 @@
+...
+
+In ccNUMA, all memory in the system is regarded (and addressed) globally. So, a data item may not be physically local but logically it belongs to one shared address space. Because the data can be physically dispersed over many nodes, the access time for different data items may well be different which explains the term non-uniform data access. The term "[[Cache Coherence | Cache Coherent]]" refers to the fact that for all CPUs any variable that is to be used must have a consistent value.

@@ -1,0 +1,3 @@
+An OS provides an interface to the user to run programs in an easy-to-use manner. To achieve this, an OS implements numerous techniques and technologies such as virtualisation of physical resources like memory, compute and storage, providing APIs called system calls or standard library and acting as a resource manager for the programs that run on the computer.
+
+The OS also tries to utilise the CPU to it's maximum by reducing idle time. Modern[[Flynn's Taxonomy |MIMD]] machines have multiple CPU cores which allow parallelism, thereby increasing the efficiency. This process is called Concurrency. Apart from allowing the OS to run multiple programs on multiple threads, concurrency also allows a single program to utilise multiple threads should the program wish to do so.
