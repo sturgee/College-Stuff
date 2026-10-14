@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "926814a53dd895a3",
+        "id": "f87530346c35cd6a",
         "type": "tabs",
         "children": [
           {
-            "id": "f7993fb4042552ff",
+            "id": "d7cf762c5752227a",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Computer Science/Projects/Benefits of Car Repair Self-Help AI Bot.md",
+                "file": "Computer Science/Projects/SIH/Features Required before Submission to Portal.md",
                 "mode": "source",
-                "source": true
+                "source": false
               },
               "icon": "lucide-file",
-              "title": "Benefits of Car Repair Self-Help AI Bot"
+              "title": "Features Required before Submission to Portal"
             }
           }
         ]
@@ -41,7 +41,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": true
+                "autoReveal": true,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -53,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#Note",
+                "query": "personal",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -78,7 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 336.5
+    "width": 387.625
   },
   "right": {
     "id": "0be5aebba917ab79",
@@ -94,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Computer Science/Projects/Benefits of Car Repair Self-Help AI Bot.md",
+                "file": "Computer Science/Projects/SIH/PS SIH26060.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +106,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Benefits of Car Repair Self-Help AI Bot"
+              "title": "Backlinks"
             }
           },
           {
@@ -113,6 +115,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "Computer Science/Projects/SIH/PS SIH26060.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -153,7 +156,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -166,46 +170,46 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "f7993fb4042552ff",
+  "active": "d7cf762c5752227a",
   "lastOpenFiles": [
     "Computer Science/Projects/Benefits of Car Repair Self-Help AI Bot.md",
+    "Computer Science/Projects/SIH/Features Required before Submission to Portal.md",
+    "Computer Science/Projects/SIH/PS SIH26060.md",
+    "Computer Science/Projects/SIH/Backend Architecture.md",
+    "Computer Science/Projects/SIH/Project Structure.md",
+    "Others/C. English/Where the Mind is Without Fear.md",
+    "Others/C. English/The Seven Ages of Man by Shakespeare.md",
+    "Others/C. English/At the Lahore Karhai.md",
+    "Computer Science/ICT/Effectiveness of Data Communications.md",
+    "Others/C. English",
+    "Computer Science/Digital Systems, Computer Architecture/Cache Coherence.md",
+    "OS/Start.md",
+    "Computer Science/Digital Systems, Computer Architecture/Virtual Memory.md",
+    "Computer Science/Projects/SIH",
+    "Computer Science/Digital Systems, Computer Architecture/Instruction Execution Cycle.md",
+    "Computer Science/Digital Systems, Computer Architecture/Flynn's Taxonomy.md",
+    "MIMD.md",
+    "Computer Science/Digital Systems, Computer Architecture/ccNUMA.md",
+    "Computer Science/Programming Languages/Macros.md",
+    "Computer Science/Programming Languages/C/List of Escape Sequences.md",
+    "Computer Science/Programming Languages/C/Scanset.md",
+    "Computer Science/Programming Languages/C/Format specifiers.md",
+    "OS",
+    "Computer Science/Digital Systems, Computer Architecture/Addressing Modes.md",
+    "Computer Science/Operating Systems",
     "Computer Science/ICT/Parity.md",
     "Computer Science/ICT/Error Detection Codes.md",
     "Computer Science/ICT/Codes.index.md",
     "Computer Science/ICT/Code Translation.md",
     "Computer Science/ICT/Gray Code.md",
-    "Computer Science/ICT/Weighted Codes and Non Weighted Codes.md",
-    "Computer Science/Programming Languages/C/Scanset.md",
-    "Computer Science/Programming Languages/Pointers.md",
-    "Untitled.md",
     "Untitled 1.base",
     "Untitled.base",
-    "Computer Science/Programming Languages/C/Format specifiers.md",
-    "Computer Science/Programming Languages/C/Formatting using Format specifiers.md",
-    "Computer Science/Programming Languages/C/List of Escape Sequences.md",
-    "Computer Science/Programming Languages/Macros.md",
     "Computer Science/Programming Languages/C",
-    "Computer Science/Programming Languages/List of Escape Sequences in C.md",
-    "Computer Science/Programming Languages/Formatting using Format specifiers.md",
-    "Computer Science/Programming Languages/Format specifiers.md",
-    "Computer Science/Floating point representation.md",
-    "Computer Science/Explicit and Implicit Normalization.md",
-    "Computer Science/Bias.md",
-    "[Bias.md",
-    "Computer Science/ICT/Effectiveness of Data Communications.md",
-    "Computer Science/Projects/Ideas for future projects.md",
     "Computer Science/Programming Languages",
-    "Computer Science/Digital Systems/Full Adder.md",
-    "Maths/Maths Assignment/Prove Matrix is Singular.md",
     "Maths/Maths Assignment",
     "Images/full-adder-using-2-xor-2-and-1-or.png",
     "Images/full-adder-using-1-xor-3-and.png",
     "Images/full-adder-circuit-diagram.png",
-    "Images",
-    "New folder",
-    "Computer Science/ICT",
-    "Computer Science/Projects",
-    "Computer Science/Digital Systems",
-    "Welcome.md"
+    "Images"
   ]
 }
