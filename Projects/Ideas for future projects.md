@@ -10,7 +10,7 @@
 
 
 
-2. **Code Snippet Organizer:** a tool that helps developers store, manage, and quickly retrieve reusable pieces of code.
+2. ~~**Code Snippet Organizer:** a tool that helps developers store, manage, and quickly retrieve reusable pieces of code.~~ #obsolete
 
 	-> has multi language support
 

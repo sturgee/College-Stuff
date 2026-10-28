@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "f87530346c35cd6a",
+        "id": "0abaefe55229e1d4",
         "type": "tabs",
         "children": [
           {
-            "id": "d7cf762c5752227a",
+            "id": "d5d6a33e08fed456",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Computer Science/Projects/SIH/Features Required before Submission to Portal.md",
-                "mode": "source",
-                "source": false
+                "file": "Computer Science/Operating Systems/Memory management.md",
+                "mode": "preview",
+                "source": true
               },
               "icon": "lucide-file",
-              "title": "Features Required before Submission to Portal"
+              "title": "Memory management"
             }
           }
         ]
@@ -41,7 +41,7 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": true,
+                "autoReveal": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
@@ -80,7 +80,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 387.625
+    "width": 387.625,
+    "collapsed": true
   },
   "right": {
     "id": "0be5aebba917ab79",
@@ -151,6 +152,18 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
+          },
+          {
+            "id": "c16bbbb02ee21386",
+            "type": "leaf",
+            "state": {
+              "type": "footnotes",
+              "state": {
+                "file": "Computer Science/DSA/Insertion Sort.md"
+              },
+              "icon": "lucide-file-signature",
+              "title": "Footnotes"
+            }
           }
         ]
       }
@@ -170,46 +183,45 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "d7cf762c5752227a",
+  "active": "d5d6a33e08fed456",
   "lastOpenFiles": [
-    "Computer Science/Projects/Benefits of Car Repair Self-Help AI Bot.md",
-    "Computer Science/Projects/SIH/Features Required before Submission to Portal.md",
-    "Computer Science/Projects/SIH/PS SIH26060.md",
-    "Computer Science/Projects/SIH/Backend Architecture.md",
-    "Computer Science/Projects/SIH/Project Structure.md",
-    "Others/C. English/Where the Mind is Without Fear.md",
-    "Others/C. English/The Seven Ages of Man by Shakespeare.md",
-    "Others/C. English/At the Lahore Karhai.md",
-    "Computer Science/ICT/Effectiveness of Data Communications.md",
-    "Others/C. English",
-    "Computer Science/Digital Systems, Computer Architecture/Cache Coherence.md",
-    "OS/Start.md",
-    "Computer Science/Digital Systems, Computer Architecture/Virtual Memory.md",
-    "Computer Science/Projects/SIH",
-    "Computer Science/Digital Systems, Computer Architecture/Instruction Execution Cycle.md",
-    "Computer Science/Digital Systems, Computer Architecture/Flynn's Taxonomy.md",
-    "MIMD.md",
-    "Computer Science/Digital Systems, Computer Architecture/ccNUMA.md",
+    "Computer Science/Operating Systems/Memory management.md~",
+    "Computer Science/Digital Systems, Computer Architecture/Full Adder.md",
+    "Computer Science/Operating Systems/Memory management.md",
     "Computer Science/Programming Languages/Macros.md",
-    "Computer Science/Programming Languages/C/List of Escape Sequences.md",
-    "Computer Science/Programming Languages/C/Scanset.md",
-    "Computer Science/Programming Languages/C/Format specifiers.md",
-    "OS",
-    "Computer Science/Digital Systems, Computer Architecture/Addressing Modes.md",
-    "Computer Science/Operating Systems",
-    "Computer Science/ICT/Parity.md",
-    "Computer Science/ICT/Error Detection Codes.md",
-    "Computer Science/ICT/Codes.index.md",
+    "Projects/SIH/Backend Architecture.md",
+    "Projects/SIH/PS SIH26060.md",
+    "Projects/SIH/Project Structure.md",
+    "Projects/SIH/Features Required before Submission to Portal.md",
+    "Computer Science/Computer Networks/Stream Sockets.md",
+    "Computer Science/Computer Networks/Sockets.md",
+    "Computer Science/Computer Networks/Datagram Sockets.md",
     "Computer Science/ICT/Code Translation.md",
+    "Computer Science/ICT/Codes.index.md",
+    "Computer Science/ICT/Weighted Codes and Non Weighted Codes.md",
+    "Computer Science/ICT/Parity.md",
     "Computer Science/ICT/Gray Code.md",
+    "Computer Science/ICT/Effectiveness of Data Communications.md",
+    "Computer Science/ICT/Error Detection Codes.md",
+    "Computer Science/Operating Systems/Virtual Memory.md",
+    "Computer Science/Operating Systems/Instruction Execution Cycle.md",
+    "Computer Science/Digital Systems, Computer Architecture/Flynn's Taxonomy.md",
+    "Computer Science/Digital Systems, Computer Architecture/Floating point representation.md",
+    "Computer Science/Digital Systems, Computer Architecture/Explicit and Implicit Normalization.md",
+    "Computer Science/Digital Systems, Computer Architecture/ccNUMA.md",
+    "Computer Science/Digital Systems, Computer Architecture/Cache Coherence.md",
+    "Computer Science/Digital Systems, Computer Architecture/Bias.md",
+    "Computer Science/Operating Systems/Start.md~",
+    "Computer Science/Operating Systems/4913",
+    "Computer Science/DSA",
+    "Computer Science/Computer Networks",
+    "Others/C. English",
+    "Projects/SIH",
+    "OS",
+    "Computer Science/Operating Systems",
     "Untitled 1.base",
-    "Untitled.base",
-    "Computer Science/Programming Languages/C",
-    "Computer Science/Programming Languages",
-    "Maths/Maths Assignment",
     "Images/full-adder-using-2-xor-2-and-1-or.png",
     "Images/full-adder-using-1-xor-3-and.png",
-    "Images/full-adder-circuit-diagram.png",
-    "Images"
+    "Images/full-adder-circuit-diagram.png"
   ]
 }
