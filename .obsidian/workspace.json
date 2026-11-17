@@ -4,7 +4,7 @@
     "type": "split",
     "children": [
       {
-        "id": "0abaefe55229e1d4",
+        "id": "ed642ca29068e8c4",
         "type": "tabs",
         "children": [
           {
@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Computer Science/Operating Systems/Memory management.md",
-                "mode": "preview",
-                "source": true
+                "file": "Computer Science/DSA/Data Structure.md",
+                "mode": "source",
+                "source": false
               },
               "icon": "lucide-file",
-              "title": "Memory management"
+              "title": "Data Structure"
             }
           }
         ]
@@ -80,8 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 387.625,
-    "collapsed": true
+    "width": 387.625
   },
   "right": {
     "id": "0be5aebba917ab79",
@@ -185,9 +184,16 @@
   },
   "active": "d5d6a33e08fed456",
   "lastOpenFiles": [
+    "Computer Science/ICT/Effectiveness of Data Communications.md",
+    "Computer Science/DSA/Data Structure.md",
+    "Computer Science/DSA/Infix to Postfix.md",
+    "Computer Science/DSA/Insertion Sort.md",
+    "Computer Science/DSA/Stack.md",
+    "Computer Science/DSA/Linked List.md",
+    "Untitled.canvas",
+    "Computer Science/Operating Systems/Memory management.md",
     "Computer Science/Operating Systems/Memory management.md~",
     "Computer Science/Digital Systems, Computer Architecture/Full Adder.md",
-    "Computer Science/Operating Systems/Memory management.md",
     "Computer Science/Programming Languages/Macros.md",
     "Projects/SIH/Backend Architecture.md",
     "Projects/SIH/PS SIH26060.md",
@@ -201,16 +207,11 @@
     "Computer Science/ICT/Weighted Codes and Non Weighted Codes.md",
     "Computer Science/ICT/Parity.md",
     "Computer Science/ICT/Gray Code.md",
-    "Computer Science/ICT/Effectiveness of Data Communications.md",
     "Computer Science/ICT/Error Detection Codes.md",
     "Computer Science/Operating Systems/Virtual Memory.md",
     "Computer Science/Operating Systems/Instruction Execution Cycle.md",
     "Computer Science/Digital Systems, Computer Architecture/Flynn's Taxonomy.md",
     "Computer Science/Digital Systems, Computer Architecture/Floating point representation.md",
-    "Computer Science/Digital Systems, Computer Architecture/Explicit and Implicit Normalization.md",
-    "Computer Science/Digital Systems, Computer Architecture/ccNUMA.md",
-    "Computer Science/Digital Systems, Computer Architecture/Cache Coherence.md",
-    "Computer Science/Digital Systems, Computer Architecture/Bias.md",
     "Computer Science/Operating Systems/Start.md~",
     "Computer Science/Operating Systems/4913",
     "Computer Science/DSA",

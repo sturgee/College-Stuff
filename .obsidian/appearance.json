@@ -1,5 +1,10 @@
 {
   "cssTheme": "Typewriter",
   "theme": "system",
-  "accentColor": ""
+  "accentColor": "",
+  "monospaceFontFamily": "JetBrains Mono",
+  "interfaceFontFamily": "Adwaita Sans",
+  "showRibbon": true,
+  "textFontFamily": "",
+  "showViewHeader": true
 }

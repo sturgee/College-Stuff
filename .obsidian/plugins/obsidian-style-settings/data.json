@@ -1,0 +1,8 @@
+{
+  "Components@@new-tab-image-select": "new-tab-image-customize",
+  "Components@@new-tab-image": "url(\"https://i.postimg.cc/prTzWB97/pngwing-com.png\")",
+  "Appearance-light@@card-layout-open-light": true,
+  "Appearance-light@@theme-light-style-select": "theme-light-background-default",
+  "Appearance-light@@accent-light": "#9A4BF1",
+  "Appearance-light@@mod-left-split-background-select-light": "mod-left-split-background-customize-light"
+}
