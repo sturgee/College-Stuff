@@ -1,0 +1,9 @@
+A very good afternoon to the respected teacher and my dear friends. Today, I, Swapnanil Sarkar, stand before you to discuss a controversual topic of great importance in our day-to-day lives: are good manners a waste of time.
+
+For one to decide and draw a conclusion, one has to understand what good manners are and why they exist in the first place. Good manners are the set of norms that dictates the personal behaviour that expected of people by the society. Actions or words that show appreciation, concern, or care for others are generally considered good manners. The foster a sense of mutual respect between two people and makes it easy for them to work together in harmony. Good manners create a ripple effect of kindness and compassion, making the world a more pleasant and curteous place.
+
+In a world where good manners are not practiced human interactions will be characterized by rudness, impatience, and selfishness.
+
+However there are times and situations were good manners may seem like a waste of time. During emergencies, prioritising good manners may delay crucial actions. While talking to people who do not reciprocate or completely disregard good manners, it would feel like a waste of time and effort. Moreover in the modern world where efficiency and results are prioritised, taking time for formalities can be viewed as counterproductive. Lastly good manners can sometimes mask genuine feelings and create superficial interactions. While trying to be polite, people may supress their true emotion leading to a lack of authenticity in communication. This causes misunderstanding.
+
+In conclusion, good manners and their importance depends on one's perspective. But largely they foster respect and positive interactions. Their inefficiency and small set backs like misunderstanding are far outweighed by their benefits in promoting a peaceful and harmonious society.

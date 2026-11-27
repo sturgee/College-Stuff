@@ -1,0 +1,3 @@
+1. The [[Fields#Magnetic Field|magnetic field]] is produced by vector source that is Idl. Whereas the [[Fields#Electric Field|electrostatic field]] is produced by scalar of source.
+2. The direction of electric field is along the direction vector (or position vector). Whereas the direction of magnetic field is perpendicular to the plane containing displacement vector and current element.
+3. Electric field applies force on stationery as well as moving charge but magnetic field applies force only on moving charge.
