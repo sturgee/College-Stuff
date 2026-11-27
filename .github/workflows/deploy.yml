@@ -39,7 +39,7 @@ jobs:
         run: npm ci
 
       - name: Build website
-        working-directory: quartz
+        working-directory: .quartz
         run: npx quartz build
 
       - name: Upload website
